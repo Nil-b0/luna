@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d16">
+  <meta name="description" content="LUNA — a personal exploration of the Moon through physics, observations and computational experiments.">
+  <title>LUNA — An Affair with the Moon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="LUNA home">LUNA<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">THE OBSERVATORY</a>
+      <a href="#explorations">EXPLORATIONS</a>
+      <a href="#fieldnotes">FIELD NOTES</a>
+    </nav>
+    <button class="sound-button" id="soundToggle" type="button" aria-pressed="false">
+      <span class="sound-icon" aria-hidden="true">♫</span>
+      <span id="soundLabel">PLAY CLAIR DE LUNE</span>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-image" role="img" aria-label="High-resolution photographic mosaic of the full Moon"></div>
+      <div class="hero-vignette"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> A PERSONAL LUNAR OBSERVATORY <span></span></p>
+        <h1 id="hero-title">An affair<br>with the <em>Moon.</em></h1>
+        <p class="hero-subtitle">A little curiosity, a little physics, and a great deal of looking up.</p>
+        <a class="discover-link" href="#about">STEP INSIDE <b>↓</b></a>
+      </div>
+      <div class="hero-coordinate">LUNA · 01 / 2027</div>
+      <div class="hero-caption">LUNAR RECONNAISSANCE ORBITER · NASA MOON MOSAIC</div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div class="section-kicker">01 — THE OBSERVATORY</div>
+      <div class="intro-grid">
+        <h2>Somewhere between<br>curiosity and <em>gravity.</em></h2>
+        <div class="intro-text">
+          <p class="lead">It began with looking up.</p>
+          <p>The Moon has been there, quietly collecting craters, sunlight and stories for billions of years. I wanted to know what it was made of, how it changes, and what its surface can tell us about the history of our Solar System.</p>
+          <p>LUNA is my small, ongoing attempt to find out — through physics, public mission data, computational experiments, and the occasional digression about how magnificent the Moon is.</p>
+        </div>
+      </div>
+      <div class="diane-portrait-block" aria-label="Portrait of Diane">
+        <div class="diane-portrait-frame">
+          <img src="assets/diane.jpg" alt="Portrait of Diane" loading="lazy">
+        </div>
+        <span class="diane-portrait-caption">DIANE</span>
+      </div>
+      <div class="rule"></div>
+      <div class="stats-row">
+        <div><span class="stat-number">384,400</span><span class="stat-label">KM · MEAN DISTANCE FROM EARTH</span></div>
+        <div><span class="stat-number">4.5B</span><span class="stat-label">YEARS · APPROXIMATE AGE</span></div>
+        <div><span class="stat-number">01</span><span class="stat-label">MOON · ENDLESS QUESTIONS</span></div>
+      </div>
+    </section>
+
+    <section class="explorations section-wrap" id="explorations">
+      <div class="section-kicker">02 — A FEW DIRECTIONS</div>
+      <div class="section-heading">
+        <h2>Things worth <em>wondering about.</em></h2>
+        <p>Research directions in progress. The science will grow here as I learn.</p>
+      </div>
+      <div class="cards">
+        <article class="topic-card">
+          <div class="card-image thermal-image" role="img" aria-label="Abstract lunar thermal landscape"></div>
+          <div class="card-content"><span class="card-index">01 / THERMAL PHYSICS</span><h3>A world of temperature extremes</h3><p>What can the Moon's day–night temperature cycle reveal about the insulating properties of lunar soil?</p><span class="card-status">EXPLORATION TO COME</span></div>
+        </article>
+        <article class="topic-card">
+          <div class="card-image crater-image" role="img" aria-label="Lunar crater surface"></div>
+          <div class="card-content"><span class="card-index">02 / IMPACT HISTORY</span><h3>Reading the scars</h3><p>Can crater populations help us reconstruct the impact history written across the lunar surface?</p><span class="card-status">EXPLORATION TO COME</span></div>
+        </article>
+        <article class="topic-card">
+          <div class="card-image gravity-image" role="img" aria-label="Abstract lunar topographic relief"></div>
+          <div class="card-content"><span class="card-index">03 / GRAVITY & INTERIOR</span><h3>What lies beneath</h3><p>How do tiny variations in the Moon's gravitational field reveal its hidden structure?</p><span class="card-status">EXPLORATION TO COME</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="quote-band">
+      <div class="quote-mark">“</div>
+      <p>We are all in the gutter, but some of us are looking at the stars.</p>
+      <span>— OSCAR WILDE</span>
+    </section>
+
+    <section class="fieldnotes section-wrap" id="fieldnotes">
+      <div class="section-kicker">03 — FIELD NOTES</div>
+      <div class="notes-heading">
+        <div>
+          <h2>Notes from under<br>the <em>same sky.</em></h2>
+          <p class="notes-intro">Daily observations, half-formed questions, small discoveries, equations in the margins, and whatever else the Moon makes me think about.</p>
+        </div>
+        <a class="all-notes-link" href="notes.html">OPEN THE NOTEBOOK ↗</a>
+      </div>
+      <div class="daily-notes" id="dailyNotes">
+        <article class="daily-note">
+          <span class="note-date">27 NOVEMBER 2026 · NOTE 001</span>
+          <h3>The beginning of an unreasonable affection</h3>
+          <p>I looked at the Moon and decided that admiring it quietly was no longer enough. I would like to learn its physics, explore its data, make plots, and build a small corner of the internet devoted to it.</p>
+          <span class="note-tag">A FIRST ENTRY</span>
+        </article>
+        <article class="daily-note">
+          <span class="note-date">FIELD NOTE · OPEN SLOT</span>
+          <h3>The next small discovery</h3>
+          <p>This space is waiting for the next observation, question, failed calculation, or tiny victory. The notebook grows one entry at a time.</p>
+          <span class="note-tag">TO BE CONTINUED</span>
+        </article>
+      </div>
+      <p class="notes-howto">New notes are added by editing <code>notes.html</code> and committing the change to GitHub. A little digital diary, maintained one day at a time.</p>
+    </section>
+
+    <button class="poem-float" id="poemToggle" type="button" aria-expanded="false" aria-controls="poemPanel">
+      <span class="poem-spark">✳</span><span> A POEM, PERHAPS?</span>
+    </button>
+    <aside class="poem-panel" id="poemPanel" aria-hidden="true">
+      <button class="poem-close" id="poemClose" type="button" aria-label="Close poem">×</button>
+      <span class="poem-label">A SMALL FLOATING THOUGHT</span>
+      <p class="poem-text" id="poemText">The night keeps its silver<br>where the day lets go;<br>the Moon says nothing,<br>and still we look below.</p>
+      <button class="poem-next" id="poemNext" type="button">ANOTHER LITTLE POEM ↗</button>
+    </aside>
+
+    <section class="closing">
+      <div class="closing-moon" aria-hidden="true"></div>
+      <p class="eyebrow">THANK YOU FOR WANDERING HERE</p>
+      <h2>Keep looking <em>up.</em></h2>
+      <a href="#top" class="back-top">BACK TO THE BEGINNING ↑</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>LUNA · A PERSONAL LUNAR OBSERVATORY</span>
+    <span>MADE WITH CURIOSITY, PYTHON & TOO MANY MOON TABS OPEN.</span>
+    <span class="credits">Hero image: NASA / GSFC / Arizona State University, LRO NAC Moon Mosaic. Replace or verify image assets and credits before launch.</span>
+  </footer>
+
+  <audio id="moonMusic" preload="none" loop>
+    <source src="assets/clair-de-lune.mp3" type="audio/mpeg">
+  </audio>
+  <script src="js/main.js"></script>
+  <!-- Privacy-friendly visitor analytics. Replace YOUR-SITE-CODE after creating a GoatCounter site. -->
+  <script data-goatcounter="https://YOUR-SITE-CODE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

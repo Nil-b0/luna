@@ -1,0 +1,88 @@
+ :root {
+  --ink:#090d16; --paper:#e9e4d9; --muted:#aaa99f; --gold:#b9a47c;
+  --line:rgba(233,228,217,.18); --serif:"Playfair Display",Georgia,serif;
+  --sans:"Manrope",Arial,sans-serif; --mono:"DM Mono",monospace;
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);font-weight:300}
+a{color:inherit;text-decoration:none} .grain{pointer-events:none;position:fixed;inset:0;z-index:5;opacity:.055;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}
+.site-header{height:82px;padding:0 5.5vw;display:flex;align-items:center;justify-content:space-between;position:absolute;z-index:10;top:0;left:0;right:0;border-bottom:1px solid rgba(255,255,255,.13)}
+.wordmark{font:500 22px var(--serif);letter-spacing:.22em;color:#f2eee5}.wordmark span{color:var(--gold)}
+nav{display:flex;gap:34px} nav a,.sound-button,.eyebrow,.hero-coordinate,.hero-caption,.section-kicker,.stat-label,.card-index,.card-status,.note-number,.note-date,.back-top,.site-footer{font:10px var(--mono);letter-spacing:.13em}
+nav a{color:#d1d0ca;transition:color .2s}nav a:hover,.back-top:hover{color:var(--gold)}
+.sound-button{border:1px solid rgba(233,228,217,.35);background:rgba(8,12,20,.3);color:var(--paper);padding:12px 15px;letter-spacing:.09em;cursor:pointer;transition:.25s}
+.sound-button:hover,.sound-button[aria-pressed=true]{border-color:var(--gold);color:#e1c99d;background:rgba(185,164,124,.1)}
+.sound-icon{font-size:15px;margin-right:8px}
+.hero{min-height:760px;height:100svh;max-height:1050px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 44%,#293142 0%,#111827 46%,#080b12 78%)}
+.hero-image{position:absolute;width:min(72vw,790px);aspect-ratio:1;left:50%;top:48%;transform:translate(-50%,-50%);border-radius:50%;background-image:url("https://svs.gsfc.nasa.gov/vis/a000000/a005000/a005001/moon_mosaic_print.jpg");background-size:cover;background-position:center;filter:grayscale(1) contrast(1.08) brightness(.88);box-shadow:0 0 55px rgba(206,210,218,.12),0 0 180px rgba(134,151,184,.13);animation:moon-arrive 2s ease-out both}
+.hero-vignette{position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,9,15,.45),transparent 28%,transparent 72%,rgba(6,9,15,.45)),linear-gradient(0deg,#090d16 0%,transparent 24%,rgba(7,10,16,.12) 70%,rgba(7,10,16,.4) 100%)}
+.hero-copy{position:relative;z-index:2;text-align:center;margin-top:65px;text-shadow:0 2px 24px rgba(0,0,0,.55)}
+.eyebrow{color:#d4c5a5;display:flex;align-items:center;justify-content:center;gap:13px}.eyebrow span{width:27px;height:1px;background:var(--gold)}
+h1,h2,h3,p{margin-top:0}.hero h1{font:400 clamp(64px,10vw,132px)/.94 var(--serif);letter-spacing:-.055em;margin:32px 0 23px}
+h1 em,h2 em{color:#c8b58f;font-weight:400}.hero-subtitle{color:#e0ddd6;font-size:14px;letter-spacing:.025em}
+.discover-link{display:inline-flex;gap:18px;align-items:center;margin-top:44px;font:10px var(--mono);letter-spacing:.18em;color:#e9e4d9;border-bottom:1px solid rgba(233,228,217,.55);padding-bottom:10px}
+.discover-link b{color:var(--gold);font-size:17px;font-weight:400}
+.hero-coordinate,.hero-caption{position:absolute;z-index:2;color:rgba(235,231,222,.65);font-size:9px}.hero-coordinate{right:5.5vw;top:112px;writing-mode:vertical-rl}.hero-caption{bottom:34px;left:5.5vw}
+.section-wrap{padding:120px 11vw}.section-kicker{color:var(--gold);margin-bottom:50px}
+.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:9vw;align-items:start}h2{font:400 clamp(37px,5.2vw,67px)/1.08 var(--serif);letter-spacing:-.035em}
+.intro-text{max-width:520px;color:#b9bac0;font-size:14px;line-height:1.95}.intro-text .lead{color:var(--paper);font:24px var(--serif);margin-bottom:15px}
+.diane-portrait-block{display:flex;flex-direction:column;align-items:center;gap:13px;margin:58px auto 8px;width:max-content}
+.diane-portrait-frame{width:clamp(112px,15vw,174px);aspect-ratio:1;border-radius:50%;overflow:hidden;border:1px solid rgba(181,153,105,.72);padding:5px;background:rgba(181,153,105,.08);box-shadow:0 0 0 7px rgba(181,153,105,.045)}
+.diane-portrait-frame img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%;background:radial-gradient(circle at 50% 35%,#6d6a68,#242a35 72%)}
+.diane-portrait-caption{font:9px var(--mono);letter-spacing:.24em;color:var(--gold,#b59b70)}
+.rule{height:1px;background:var(--line);margin:75px 0 35px}.stats-row{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.stats-row>div{display:flex;flex-direction:column;gap:9px}
+.stat-number{font:34px var(--serif);color:#e5dece}.stat-label{color:#8d9099;font-size:9px}
+.explorations{background:#0d1320;padding-top:110px}.section-heading{display:flex;align-items:end;justify-content:space-between;gap:40px;margin-bottom:48px}.section-heading h2{max-width:590px;margin:0}
+.section-heading p{color:#999da7;font-size:12px;max-width:260px;line-height:1.8;margin-bottom:5px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.topic-card{border:1px solid rgba(233,228,217,.13);background:#111a2a;min-width:0}.card-image{height:220px;background-size:cover;background-position:center;filter:saturate(.55)}
+.thermal-image{background-image:radial-gradient(ellipse at 65% 40%,rgba(197,174,130,.4),transparent 28%),linear-gradient(135deg,#30394a,#101827 65%,#080d17)}
+.crater-image{background-image:url("https://svs.gsfc.nasa.gov/vis/a000000/a005000/a005001/moon_mosaic_print.jpg");background-position:30% 45%}
+.gravity-image{background-image:radial-gradient(ellipse at 35% 45%,rgba(127,145,170,.38),transparent 23%),radial-gradient(ellipse at 70% 65%,rgba(185,164,124,.2),transparent 30%),linear-gradient(135deg,#202c40,#0a101c)}
+.card-content{padding:25px 23px 27px}.card-index{color:var(--gold);font-size:9px}.card-content h3{font:23px/1.2 var(--serif);margin:19px 0 12px}
+.card-content p{color:#aeb2bb;font-size:12px;line-height:1.8;min-height:66px}.card-status{display:block;font-size:8px;color:#777f8e;margin-top:22px}
+.quote-band{padding:100px 20px;text-align:center;background:#e8e3d8;color:#161b24}.quote-mark{color:#a38e68;font:80px/.7 var(--serif)}
+.quote-band p{font:clamp(23px,3vw,36px) var(--serif);margin:24px auto 20px;max-width:750px}.quote-band span{font:9px var(--mono);letter-spacing:.18em;color:#777266}
+.notes-grid{display:grid;grid-template-columns:1fr 1fr;gap:10vw}.notes-grid h2{margin:0 0 24px}.notes-intro{color:#aeb2bb;font-size:13px;line-height:1.9;max-width:420px}
+.note-placeholder{align-self:center;border-left:1px solid var(--gold);padding:9px 0 9px 28px}.note-number,.note-date{color:var(--gold);font-size:9px}
+.note-title{display:block;font:25px var(--serif);margin:23px 0 12px}.note-placeholder p{color:#aeb2bb;font-size:12px;line-height:1.8;max-width:380px}
+.closing{min-height:440px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 90%,#273044 0%,#101827 45%,#090d16 78%)}
+.closing-moon{position:absolute;width:270px;height:270px;border-radius:50%;background:url("https://svs.gsfc.nasa.gov/vis/a000000/a005000/a005001/moon_mosaic_print.jpg") center/cover;opacity:.12;filter:grayscale(1)}
+.closing>*:not(.closing-moon){position:relative}.closing h2{font-size:clamp(48px,7vw,78px);margin:22px 0 32px}
+.back-top{color:#d8d1c4;border-bottom:1px solid var(--gold);padding-bottom:9px}
+.site-footer{display:flex;flex-wrap:wrap;gap:15px 30px;justify-content:space-between;padding:25px 5.5vw;color:#777e8b;font-size:8px;line-height:1.8}.credits{width:100%;letter-spacing:.04em;color:#626a78}
+@keyframes moon-arrive{from{opacity:0;transform:translate(-50%,-47%) scale(.96)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+@media(max-width:850px){.site-header{padding:0 5vw;height:72px}nav{gap:14px}nav a{font-size:8px}.sound-button{padding:10px;font-size:8px}.hero{min-height:690px}.hero-image{width:min(92vw,690px);top:43%}.hero-copy{margin-top:115px}.section-wrap{padding:85px 7vw}.intro-grid,.notes-grid{grid-template-columns:1fr;gap:35px}.cards{grid-template-columns:1fr 1fr}.topic-card:last-child{grid-column:1/-1}}
+@media(max-width:560px){.site-header{height:68px}nav{display:none}.hero{min-height:680px}.hero-image{width:112vw;top:40%}.hero-copy{margin-top:100px;padding:0 20px}.hero h1{font-size:66px}.hero-subtitle{font-size:12px;line-height:1.7}.hero-coordinate{top:90px;right:5vw}.hero-caption{left:5vw;bottom:22px;font-size:7px}.section-wrap{padding:75px 7vw}.section-kicker{margin-bottom:32px}.intro-grid{gap:24px}.stats-row{gap:10px}.stat-number{font-size:27px}.stat-label{font-size:7px;line-height:1.6}.section-heading{display:block}.section-heading p{margin-top:20px}.cards{grid-template-columns:1fr}.topic-card:last-child{grid-column:auto}.card-image{height:210px}.quote-band{padding:80px 25px}.site-footer{padding:25px 7vw;flex-direction:column;gap:8px}}
+
+
+/* Daily notebook */
+.notes-heading{display:flex;align-items:end;justify-content:space-between;gap:35px;margin-bottom:44px}
+.notes-heading h2{margin:0 0 20px}
+.all-notes-link{font:9px var(--mono);letter-spacing:.13em;color:#d8c69f;border-bottom:1px solid var(--gold);padding-bottom:9px;white-space:nowrap}
+.daily-notes{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.daily-note,.journal-entry{border:1px solid rgba(233,228,217,.15);background:linear-gradient(145deg,rgba(25,35,52,.78),rgba(13,19,31,.72));padding:28px}
+.daily-note h3{font:25px/1.25 var(--serif);margin:20px 0 13px;color:#eee8dc}
+.daily-note p,.journal-entry p{font-size:13px;line-height:1.9;color:#b4b7bf}
+.note-tag{display:inline-block;margin-top:13px;color:var(--gold);font:9px var(--mono);letter-spacing:.12em}
+.notes-howto{font-size:11px;line-height:1.8;color:#777f8e;margin-top:22px}
+.notes-howto code,.journal-instructions code{color:#ddc99e}
+.poem-float{position:fixed;right:26px;bottom:25px;z-index:20;display:flex;align-items:center;gap:10px;padding:14px 17px;border:1px solid rgba(213,193,151,.6);background:rgba(12,17,27,.92);backdrop-filter:blur(12px);color:#e8dfcf;font:9px var(--mono);letter-spacing:.1em;cursor:pointer;box-shadow:0 10px 40px rgba(0,0,0,.25);transition:.25s}
+.poem-float:hover{background:#1a2435;border-color:#d8c69f;transform:translateY(-3px)}
+.poem-spark{font-size:17px;color:#d4bd8e}
+.poem-panel{position:fixed;right:26px;bottom:83px;z-index:21;width:min(340px,calc(100vw - 40px));padding:30px 28px 25px;background:#e8e2d6;color:#171c25;box-shadow:0 20px 70px rgba(0,0,0,.45);border:1px solid rgba(185,164,124,.7);opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .25s,transform .25s,visibility .25s}
+.poem-panel.is-open{opacity:1;visibility:visible;transform:translateY(0)}
+.poem-close{position:absolute;top:10px;right:14px;border:0;background:none;color:#5b5b58;font:25px var(--serif);cursor:pointer}
+.poem-label{font:8px var(--mono);letter-spacing:.15em;color:#8b7858}
+.poem-text{font:23px/1.55 var(--serif);white-space:pre-line;margin:25px 0 22px;color:#202633}
+.poem-next{border:0;border-bottom:1px solid #a38e68;background:none;padding:0 0 7px;color:#66583f;font:8px var(--mono);letter-spacing:.12em;cursor:pointer}
+.notes-page{max-width:900px;margin:0 auto;padding:170px 35px 110px;min-height:80vh}
+.notes-page h1{font:400 clamp(55px,8vw,90px)/1 var(--serif);letter-spacing:-.05em;margin:25px 0}
+.notes-page h1 em{color:#c8b58f}
+.notes-page-intro{max-width:560px;color:#aeb2bb;line-height:1.9;font-size:14px;margin-bottom:65px}
+.journal-entry{margin-bottom:20px;padding:34px 36px}
+.journal-entry h2{font-size:34px;margin:22px 0 15px}
+.journal-instructions{margin:65px 0 45px;padding:28px;border-left:1px solid var(--gold);background:rgba(18,26,40,.55)}
+.journal-instructions .section-kicker{margin-bottom:20px}
+.journal-instructions p{font-size:12px;line-height:1.9;color:#aeb2bb}
+.back-home{font:9px var(--mono);letter-spacing:.1em}
+@media(max-width:700px){.notes-heading{display:block}.all-notes-link{display:inline-block;margin-top:10px}.daily-notes{grid-template-columns:1fr}.poem-float{right:14px;bottom:14px}.poem-panel{right:14px;bottom:70px}.notes-page{padding:130px 7vw 75px}.journal-entry{padding:25px 22px}.journal-entry h2{font-size:28px}.notes-header nav{display:none}}
